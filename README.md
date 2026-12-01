@@ -1,4 +1,4 @@
-### Olá! Eu sou o Weslley Cássio 👋
+### Olá! Eu sou o Weslley Santos 👋
 
 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na Uninter, em transição de carreira para a área de tecnologia e em busca da minha primeira oportunidade de **estágio em TI / Desenvolvimento**.
 
